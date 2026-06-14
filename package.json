@@ -1,0 +1,17 @@
+{
+  "name": "@zynu/worker",
+  "version": "0.1.0",
+  "description": "Background job workers for ZynU — thumbnail generation, video transcoding, and notifications",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0"
+  }
+}

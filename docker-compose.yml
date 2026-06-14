@@ -1,0 +1,19 @@
+version: "3.9"
+services:
+  worker:
+    build: .
+    restart: unless-stopped
+    environment:
+      - ZYNU_API_KEY=${ZYNU_API_KEY}
+      - LOG_LEVEL=info
+      - WORKER_CONCURRENCY=3
+    volumes:
+      - ./tmp:/app/tmp
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
