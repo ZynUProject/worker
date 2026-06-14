@@ -1,6 +1,6 @@
 # @zynu/worker
 
-Background job service for the [ZynU](https://zynu.net) platform.
+Background job service for the ZynU platform.
 Handles thumbnail generation, video transcoding, and push/email notifications.
 
 ![license](https://img.shields.io/badge/license-MIT-blue)
@@ -36,4 +36,4 @@ docker-compose up -d
 
 ## License
 
-MIT © [ZynU](https://zynu.net)
+MIT © ZynU
